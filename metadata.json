@@ -1,0 +1,6 @@
+{
+  "name": "Panda Glide",
+  "description": "Float through pastel skies with a cute umbrella-gliding panda, dodging storm clouds and birds while collecting golden coins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
