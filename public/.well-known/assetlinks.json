@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.panda_glide_f61j.twa",
+        "sha256_cert_fingerprints": ["08:66:14:84:F2:94:D2:5A:62:3B:08:AA:B4:96:5C:7B:F1:0B:07:BE:B0:CF:0A:ED:01:B7:DA:4A:31:4E:39:DE"]
+      }
+    }]
